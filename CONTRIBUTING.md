@@ -4,9 +4,13 @@
 Este documento estabelece as orientações para organização e contribuição dos integrantes no desenvolvimento do Portal de Transparência e Acompanhamento de Benefícios Sociais.
 
 ## 2. Equipe
-- Marcelo Ferreira
-- Anne Louise
-- Ionaldo Dias
+
+O projeto será desenvolvido de forma colaborativa pelos seguintes integrantes:
+
+- **Marcelo Ferreira:** planejamento, documentação, integração e testes.
+- **Anne Louise:** desenvolvimento Back-end (PHP) e banco de dados.
+- **Ionaldo Dias:** desenvolvimento Front-end (HTML, CSS e JavaScript).
+- **Heloisa:** desenvolvimento Front-end e Back-end, colaborando na implementação das funcionalidades e integração do sistema.
 
 ## 3. Organização do trabalho
 As atividades serão organizadas por meio do GitHub Projects, utilizando um quadro Kanban para acompanhar as tarefas, prioridades, responsáveis e Sprints.
