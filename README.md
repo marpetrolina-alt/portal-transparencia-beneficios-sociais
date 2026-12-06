@@ -56,4 +56,37 @@ O projeto propõe uma plataforma que centralize essas informações e facilite o
 - Cadastro de cidadãos.
 - Solicitação digital de benefícios sociais e Carteira PCD.
 - Anexação e análise de documentos.
-- Agendamento e registro de
+- Agendamento e registro de avaliação biopsicossocial.
+- Acompanhamento do andamento dos protocolos.
+- Emissão digital da Carteira PCD com QR Code.
+- Validação da carteira digital.
+- Notificações sobre atualizações dos processos.
+- Controle de acesso e auditoria.
+
+## 6. Equipe do Projeto
+
+- Marcelo Ferreira
+- Anne Louise
+- Ionaldo Dias
+- Heloisa
+
+## 7. Organização e Gerenciamento
+
+O desenvolvimento será organizado utilizando metodologias ágeis, com acompanhamento das atividades por meio do GitHub Projects.
+
+Serão utilizados:
+
+- GitHub para versionamento e documentação.
+- GitHub Projects para gerenciamento do backlog e das Sprints.
+- GitFlow para organização das branches e controle do desenvolvimento.
+- Histórias de usuário e Story Points para planejamento das funcionalidades.
+
+## 8. Situação do Projeto
+
+O projeto encontra-se na etapa de planejamento e estruturação da solução, com requisitos iniciais levantados, histórias de usuário organizadas em Sprints, arquitetura documentada por meio de ADR e protótipo de interface desenvolvido no Figma.
+
+O desenvolvimento das funcionalidades está previsto para ocorrer de forma incremental, seguindo a organização estabelecida no GitHub Projects.
+
+## 9. Observação
+
+Este projeto possui finalidade acadêmica e representa uma proposta de solução tecnológica. Não constitui um sistema oficial de concessão ou gerenciamento de benefícios sociais.
