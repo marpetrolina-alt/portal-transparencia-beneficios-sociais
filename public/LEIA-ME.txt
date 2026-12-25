@@ -1,0 +1,30 @@
+CRUD de Cidadãos — Portal de Transparência
+
+Instalação:
+1. Faça uma cópia de segurança da pasta public atual.
+2. Extraia a pasta public deste pacote.
+3. Copie o conteúdo da pasta public extraída para:
+   C:\xampp\htdocs\portal-transparencia-beneficios-sociais\public
+4. Não substitua nem apague a pasta config. O módulo usa:
+   ../config/database.php
+5. Confirme que o banco portal_transparencia e a tabela cidadaos existentes continuam no lugar.
+6. Abra:
+   http://localhost/portal-transparencia-beneficios-sociais/public/
+
+Arquivos:
+- cadastro/salvar: Create
+- listar: Read
+- editar/atualizar: Update
+- desativar/reativar: exclusão lógica e recuperação
+- _init.php: inicialização, escape HTML, mensagens e proteção CSRF
+- assets/css/style.css: estilos responsivos
+
+Compatibilidade esperada: PHP 8.2, PDO MySQL, tabela cidadaos conforme criada no projeto.
+A tabela deve conter: id, nome, cpf, data_nascimento, telefone, email, endereco, status.
+A coluna status deve aceitar 'ativo' e 'inativo'.
+
+Observações:
+- Não existe exclusão física de cidadãos.
+- A validação de CPF verifica 11 dígitos, mas ainda não calcula os dígitos verificadores.
+- Use apenas dados fictícios nos testes.
+- Este módulo é uma aplicação PHP com formulários; ainda não é a API REST documentada do Marco 2.
