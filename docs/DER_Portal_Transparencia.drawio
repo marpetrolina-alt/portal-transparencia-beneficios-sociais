@@ -1,0 +1,22 @@
+<mxfile host="app.diagrams.net" modified="2026-12-28T18:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="DER-PORTAL" name="DER_Portal_Transparencia">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="DIAGRAMA ENTIDADE-RELACIONAMENTO (DER)&#xa;Portal de Transparência e Acompanhamento de Benefícios Sociais&#xa;Banco de dados: portal_transparencia" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#1F2937;" vertex="1" parent="1">
+          <mxGeometry x="160" y="35" width="850" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="cidadaos" value="&lt;b&gt;CIDADÃOS&lt;/b&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;&lt;b&gt;PK&lt;/b&gt; id : INT(10) UNSIGNED — AUTO_INCREMENT&lt;br&gt;nome : VARCHAR(150) NOT NULL&lt;br&gt;&lt;b&gt;UQ&lt;/b&gt; cpf : CHAR(11) NOT NULL&lt;br&gt;data_nascimento : DATE NOT NULL&lt;br&gt;telefone : VARCHAR(20) NULL&lt;br&gt;email : VARCHAR(150) NULL&lt;br&gt;endereco : VARCHAR(255) NULL&lt;br&gt;status : ENUM('ativo','inativo') NOT NULL&lt;br&gt;criado_em : TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP&lt;br&gt;atualizado_em : TIMESTAMP NOT NULL ON UPDATE CURRENT_TIMESTAMP&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=12;spacingLeft=12;spacingRight=12;spacingBottom=10;fontSize=14;fillColor=#E8F3FF;strokeColor=#4A86C5;strokeWidth=2;fontColor=#1F2937;" vertex="1" parent="1">
+          <mxGeometry x="125" y="185" width="430" height="360" as="geometry"/>
+        </mxCell>
+        <mxCell id="usuarios" value="&lt;b&gt;USUÁRIOS&lt;/b&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;&lt;b&gt;PK&lt;/b&gt; id : INT(10) UNSIGNED — AUTO_INCREMENT&lt;br&gt;nome : VARCHAR(150) NOT NULL&lt;br&gt;&lt;b&gt;UQ&lt;/b&gt; email : VARCHAR(150) NOT NULL&lt;br&gt;senha : VARCHAR(255) NOT NULL&lt;br&gt;perfil : ENUM('administrador','atendente') NOT NULL&lt;br&gt;status : ENUM('ativo','inativo') NOT NULL&lt;br&gt;criado_em : TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP&lt;br&gt;atualizado_em : TIMESTAMP NOT NULL ON UPDATE CURRENT_TIMESTAMP&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=12;spacingLeft=12;spacingRight=12;spacingBottom=10;fontSize=14;fillColor=#EAF7EA;strokeColor=#5B9B65;strokeWidth=2;fontColor=#1F2937;" vertex="1" parent="1">
+          <mxGeometry x="615" y="185" width="430" height="320" as="geometry"/>
+        </mxCell>
+        <mxCell id="note" value="Observação: na estrutura atual do banco não foram encontradas chaves estrangeiras. Portanto, as entidades são representadas sem relacionamento entre si.&#xa;&#xa;PK = Chave primária   |   UQ = Índice único" style="shape=note;whiteSpace=wrap;html=1;size=18;align=left;verticalAlign=middle;fontSize=13;fillColor=#FFF8DC;strokeColor=#D6B656;fontColor=#5B4A16;" vertex="1" parent="1">
+          <mxGeometry x="270" y="610" width="630" height="105" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
